@@ -1,0 +1,11 @@
+group,factor,label,definition,source
+built_environment,population_density,Population density,Natural logarithm of 1 plus residents per square mile,ACS table B01003; TIGER/Line boundaries
+built_environment,building_density,Building density,Natural logarithm of 1 plus mapped buildings per square mile,OpenStreetMap building features
+built_environment,multifamily_housing,Multifamily housing,Percent of housing units in structures with two or more units,ACS table B25024
+built_environment,residential_land_share,Residential land share,Residential land area divided by the land area of the area (at most 1),"Florida statewide land use and land cover, classes 1100 to 1390 (observed use); California general plan land use, residential designations (planned use)"
+built_environment,distance_to_coast,Distance to coast,Natural logarithm of 1 plus miles from the centroid of the area to the nearest coastline,TIGER/Line coastline
+population,non_white_share,Non-White share,Percent of residents who are not White alone,ACS table B02001
+population,aged_65_or_older,Aged 65 or older,Percent of residents aged 65 or older,ACS table S0101 (census tracts); table B01001 (block groups)
+population,bachelors_degree,Bachelor's degree,Percent of residents aged 25 or older with a bachelor's degree or higher,ACS table S1501 (census tracts); table B15003 (block groups)
+population,poverty,Poverty,Percent of residents below the poverty level (census tracts); percent of families below the poverty level (block groups),ACS table S1701 (census tracts); table B17010 (block groups)
+population,no_home_internet,No home internet,Percent of households without internet access,ACS table B28002

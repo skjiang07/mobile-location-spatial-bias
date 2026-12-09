@@ -1,0 +1,13 @@
+dataset,state,scale,model,deviance_r2,increment_over_controls_only_pct_points,residual_deviance_accounted_pct,qic
+Gravy,FL,census_tract,controls_only,0.6667751635970603,0.0,0.0,3510.715079626599
+Gravy,FL,census_tract,controls_and_ten_factors,0.7207886439870048,5.401348038994448,16.20932010140766,3336.457310069676
+Gravy,FL,block_group,controls_only,0.7004020295958737,0.0,0.0,8521.18024922788
+Gravy,FL,block_group,controls_and_ten_factors,0.7172720942611026,1.6870064665228948,5.630900851054831,8377.886424654405
+Undisclosed,FL,census_tract,controls_only,0.75537361117165,0.0,0.0,3266.457593889539
+Undisclosed,FL,census_tract,controls_and_ten_factors,0.8413153727305718,8.594176155892182,35.13184410338724,2968.194439364069
+Undisclosed,FL,block_group,controls_only,0.7678403085290723,0.0,0.0,8249.059763536745
+Undisclosed,FL,block_group,controls_and_ten_factors,0.8177280025167676,4.98876939876954,21.488525278274928,7791.345613468961
+Unacast,CA,census_tract,controls_only,0.7412692756537105,0.0,0.0,5903.555845877164
+Unacast,CA,census_tract,controls_and_ten_factors,0.7828541297869425,4.158485413323188,16.072638546620396,5659.223608712459
+Unacast,CA,block_group,controls_only,0.7414132529431936,0.0,0.0,16552.15148388591
+Unacast,CA,block_group,controls_and_ten_factors,0.7598850050355418,1.8471752092348224,7.143348335748367,16253.653848794398

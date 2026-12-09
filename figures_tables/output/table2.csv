@@ -1,0 +1,16 @@
+row,"Gravy, FL","Undisclosed, FL","Unacast, CA"
+Built environment: Population density,"-0.009 [-0.025, 0.006]","0.030 [0.019, 0.042] *","-0.002 [-0.015, 0.011]"
+Built environment: Building density,"-0.005 [-0.016, 0.007]","-0.021 [-0.028, -0.015] *","-0.008 [-0.015, -0.000]"
+Built environment: Multifamily housing,"0.014 [0.006, 0.023] *","-0.015 [-0.022, -0.007] *","0.016 [0.009, 0.022] *"
+Built environment: Residential land share,"0.049 [0.040, 0.059] *","0.058 [0.050, 0.067] *","0.048 [0.043, 0.053] *"
+Built environment: Distance to coast,"-0.013 [-0.024, -0.002]","0.015 [0.006, 0.023] *","-0.014 [-0.023, -0.006] *"
+Population: Non-White share,"0.009 [-0.002, 0.020]","0.006 [-0.003, 0.015]","-0.001 [-0.006, 0.004]"
+Population: Aged 65 or older,"-0.009 [-0.017, 0.000]","-0.006 [-0.013, 0.001]","-0.009 [-0.014, -0.003] *"
+Population: Bachelor's degree,"-0.000 [-0.009, 0.008]","0.014 [0.006, 0.023] *","0.019 [0.012, 0.027] *"
+Population: Poverty,"0.004 [-0.004, 0.011]","0.005 [-0.002, 0.011]","-0.005 [-0.011, 0.002]"
+Population: No home internet,"0.001 [-0.005, 0.006]","-0.003 [-0.007, 0.002]","0.008 [0.003, 0.013] *"
+Residual deviance accounted for (%): Built environment,11.7,29.7,12.9
+Residual deviance accounted for (%): Population,4.5,5.5,3.1
+Residual deviance accounted for (%): All ten factors,16.2,35.1,16.1
+Mean discrepancy,0.261,0.274,0.275
+Census tracts (counties),"4,978 (66)","5,042 (67)","8,919 (58)"

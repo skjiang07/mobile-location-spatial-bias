@@ -1,0 +1,4 @@
+dataset,state,scale,adjusted_correlation_with_sampling_rate,adjusted_correlation_with_sampling_rate_ci_low,adjusted_correlation_with_sampling_rate_ci_high
+Gravy,FL,census_tract,-0.3825874099093797,-0.4441105925073854,-0.3051780572952265
+Undisclosed,FL,census_tract,-0.6086742730328489,-0.6638691379430156,-0.5271294250427967
+Unacast,CA,census_tract,-0.5574558178240941,-0.5904584251640579,-0.4886489281161294

@@ -1,0 +1,8 @@
+dataset,near_proportional_residents_pct_county,near_proportional_residents_pct_census_tract,near_proportional_residents_pct_block_group,total_variation_distance_county,total_variation_distance_census_tract,total_variation_distance_block_group
+"Gravy, FL",72.4,44.1,30.9,0.079,0.154,0.217
+"Undisclosed, FL",78.4,33.4,21.6,0.067,0.217,0.302
+"Unacast, CA",84.2,33.5,28.1,0.078,0.216,0.266
+"Advan, FL",96.5,52.5,40.6,0.054,0.142,0.186
+"Advan, CA",84.5,30.6,22.7,0.075,0.234,0.315
+"Replica, FL",97.9,69.4,53.9,0.033,0.089,0.124
+"Replica, CA",98.6,65.5,56.5,0.040,0.093,0.115

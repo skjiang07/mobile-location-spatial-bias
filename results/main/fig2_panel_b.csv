@@ -1,0 +1,13 @@
+dataset,state,outcome,residents_pct
+Gravy,FL,near_proportional_only,10.22677305182949
+Gravy,FL,both,34.3607037830734
+Gravy,FL,representative_only,40.905977692650524
+Gravy,FL,neither,14.506545472446602
+Undisclosed,FL,near_proportional_only,25.900244933295127
+Undisclosed,FL,both,7.558815655705599
+Undisclosed,FL,representative_only,22.68993311114586
+Undisclosed,FL,neither,43.85100629985341
+Unacast,CA,near_proportional_only,28.09605639749934
+Unacast,CA,both,5.5852002535533245
+Unacast,CA,representative_only,18.366623996339616
+Unacast,CA,neither,47.952119352607724

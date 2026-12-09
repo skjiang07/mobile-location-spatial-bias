@@ -1,0 +1,4 @@
+dataset,mean_spatial_representativeness_county,mean_spatial_representativeness_census_tract,mean_spatial_representativeness_block_group,representative_residents_pct_county,representative_residents_pct_census_tract,representative_residents_pct_block_group,near_proportional_and_representative_residents_pct_county,near_proportional_and_representative_residents_pct_census_tract,near_proportional_and_representative_residents_pct_block_group,correlation_with_sampling_rate_county,correlation_with_sampling_rate_census_tract,correlation_with_sampling_rate_block_group
+"Gravy, FL",0.91,0.86,0.84,99.4,75.3,72.1,72.2,34.4,23.8,0.40,-0.26,-0.29
+"Undisclosed, FL",0.62,0.69,0.72,2.6,30.2,39.2,1.8,7.6,6.1,0.31,-0.49,-0.48
+"Unacast, CA",0.73,0.70,0.71,14.5,24.0,29.6,9.7,5.6,5.5,0.57,-0.49,-0.44

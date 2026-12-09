@@ -1,0 +1,10 @@
+dataset,state,scale,group,residual_deviance_accounted_pct
+Gravy,FL,census_tract,built_environment,11.734008619888474
+Gravy,FL,census_tract,population,4.475311481519185
+Gravy,FL,census_tract,all_ten_factors,16.20932010140766
+Undisclosed,FL,census_tract,built_environment,29.66500313029472
+Undisclosed,FL,census_tract,population,5.466840973092515
+Undisclosed,FL,census_tract,all_ten_factors,35.13184410338724
+Unacast,CA,census_tract,built_environment,12.92676077925224
+Unacast,CA,census_tract,population,3.145877767368154
+Unacast,CA,census_tract,all_ten_factors,16.072638546620396

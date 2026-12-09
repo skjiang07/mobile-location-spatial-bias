@@ -1,0 +1,4 @@
+dataset,state,scale,mean_discrepancy,n_areas,n_counties
+Gravy,FL,census_tract,0.2612906695068701,4978,66
+Undisclosed,FL,census_tract,0.2742285182280395,5042,67
+Unacast,CA,census_tract,0.274900366652651,8919,58

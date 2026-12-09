@@ -1,0 +1,7 @@
+dataset,state,scale,n_areas,morans_i,p,n_eigenvectors,morans_i_with_eigenvectors,p_with_eigenvectors
+Gravy,FL,census_tract,4978,0.031366686280507,0.001,100,0.0073478122681257,0.119
+Gravy,FL,block_group,12945,0.0136060402451552,0.001,,,
+Undisclosed,FL,census_tract,5042,0.0411180472226304,0.002,200,0.0099700531399633,0.063
+Undisclosed,FL,block_group,13189,0.0413430734381641,0.001,,,
+Unacast,CA,census_tract,8919,0.0643309519832501,0.001,300,0.0202092128141643,0.001
+Unacast,CA,block_group,24906,0.0341468935294334,0.001,,,

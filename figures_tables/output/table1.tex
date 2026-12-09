@@ -1,0 +1,36 @@
+\begin{table*}[t!]
+\centering
+\caption{Sampling rate and spatial representativeness at county, census-tract, and block-group scales.}
+\label{tab:measures}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{57pt}*{12}{>{\centering\arraybackslash}p{33.9pt}}@{}}
+\toprule
+\multicolumn{13}{@{}l}{\textbf{Sampling rate}} \\[1pt]
+ & \multicolumn{6}{>{\centering\arraybackslash}b{223.4pt}}{Residents in near-proportional areas (\%)} & \multicolumn{6}{>{\centering\arraybackslash}b{223.4pt}@{}}{Total variation distance} \\
+\cmidrule(lr){2-7}\cmidrule(l){8-13}
+Dataset & \multicolumn{2}{c}{County} & \multicolumn{2}{c}{Census tract} & \multicolumn{2}{c}{Block group} & \multicolumn{2}{c}{County} & \multicolumn{2}{c}{Census tract} & \multicolumn{2}{c@{}}{Block group} \\
+\midrule
+Gravy, FL & \multicolumn{2}{c}{72.4} & \multicolumn{2}{c}{44.1} & \multicolumn{2}{c}{30.9} & \multicolumn{2}{c}{0.079} & \multicolumn{2}{c}{0.154} & \multicolumn{2}{c@{}}{0.217} \\
+Undisclosed, FL & \multicolumn{2}{c}{78.4} & \multicolumn{2}{c}{33.4} & \multicolumn{2}{c}{21.6} & \multicolumn{2}{c}{0.067} & \multicolumn{2}{c}{0.217} & \multicolumn{2}{c@{}}{0.302} \\
+Unacast, CA & \multicolumn{2}{c}{84.2} & \multicolumn{2}{c}{33.5} & \multicolumn{2}{c}{28.1} & \multicolumn{2}{c}{0.078} & \multicolumn{2}{c}{0.216} & \multicolumn{2}{c@{}}{0.266} \\
+Advan, FL & \multicolumn{2}{c}{96.5} & \multicolumn{2}{c}{52.5} & \multicolumn{2}{c}{40.6} & \multicolumn{2}{c}{0.054} & \multicolumn{2}{c}{0.142} & \multicolumn{2}{c@{}}{0.186} \\
+Advan, CA & \multicolumn{2}{c}{84.5} & \multicolumn{2}{c}{30.6} & \multicolumn{2}{c}{22.7} & \multicolumn{2}{c}{0.075} & \multicolumn{2}{c}{0.234} & \multicolumn{2}{c@{}}{0.315} \\
+Replica, FL & \multicolumn{2}{c}{97.9} & \multicolumn{2}{c}{69.4} & \multicolumn{2}{c}{53.9} & \multicolumn{2}{c}{0.033} & \multicolumn{2}{c}{0.089} & \multicolumn{2}{c@{}}{0.124} \\
+Replica, CA & \multicolumn{2}{c}{98.6} & \multicolumn{2}{c}{65.5} & \multicolumn{2}{c}{56.5} & \multicolumn{2}{c}{0.040} & \multicolumn{2}{c}{0.093} & \multicolumn{2}{c@{}}{0.115} \\
+\midrule
+\multicolumn{13}{@{}l}{\textbf{Spatial representativeness}} \\[1pt]
+ & \multicolumn{3}{>{\centering\arraybackslash}b{109.7pt}}{Mean} & \multicolumn{3}{>{\centering\arraybackslash}b{109.7pt}}{Residents in representative\newline areas (\%)} & \multicolumn{3}{>{\centering\arraybackslash}b{109.7pt}}{Residents in near-proportional\newline and representative areas (\%)} & \multicolumn{3}{>{\centering\arraybackslash}b{109.7pt}@{}}{Correlation with the sampling rate} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(l){11-13}
+Dataset & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}}{County} & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}}{Census tract} & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}}{Block group} & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}}{County} & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}}{Census tract} & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}}{Block group} & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}}{County} & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}}{Census tract} & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}}{Block group} & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}}{County} & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}}{Census tract} & \multicolumn{1}{>{\centering\arraybackslash}b{33.9pt}@{}}{Block group} \\
+\midrule
+Gravy, FL & 0.91 & 0.86 & 0.84 & 99.4 & 75.3 & 72.1 & 72.2 & 34.4 & 23.8 & 0.40 & $-$0.26 & $-$0.29 \\
+Undisclosed, FL & 0.62 & 0.69 & 0.72 & 2.6 & 30.2 & 39.2 & 1.8 & 7.6 & 6.1 & 0.31 & $-$0.49 & $-$0.48 \\
+Unacast, CA & 0.73 & 0.70 & 0.71 & 14.5 & 24.0 & 29.6 & 9.7 & 5.6 & 5.5 & 0.57 & $-$0.49 & $-$0.44 \\
+\bottomrule
+\end{tabular}
+
+\vspace{3pt}
+\begin{minipage}{\textwidth}
+\addtabletext{\leftskip=0pt \sffamily Near-proportional areas have a sampling rate between 0.8 and 1.25 times the statewide rate. Total variation distance is half the sum of the absolute differences between each area's share of records and its share of residents. Spatial representativeness requires home locations and therefore covers Gravy, Undisclosed, and Unacast. It was computed separately at each scale, and its mean is resident-weighted. Representative areas have a spatial representativeness of 0.8 or higher. SI Appendix, Table S4 gives the shares in near-proportional and representative areas for other thresholds. Shares in the upper part refer to all analyzed residents. In the lower part, shares refer to residents of areas with a defined spatial representativeness (98--100\% of analyzed residents). Correlation is the resident-weighted Spearman correlation between sampling rate and spatial representativeness across areas. The 95\% intervals of the county correlations (58 to 67 counties) are 0.11 to 0.62 (Gravy); $-$0.25 to 0.70 (Undisclosed); and 0.15 to 0.83 (Unacast). Those of the census-tract and block-group correlations exclude zero. All intervals are percentile intervals from a county-cluster bootstrap with 1,000 resamples. SI Appendix, Tables S2 and S3 give the interval of every estimate. Values in the text are rounded from the unrounded estimates. The analysis covers 67 counties, 5,067 census tracts, and 13,284 block groups in Florida, and 58, 9,036, and 25,477 in California. Replica counts synthetic households calibrated to census data and is shown as a reference. FL, Florida. CA, California.\par}
+\end{minipage}
+\end{table*}

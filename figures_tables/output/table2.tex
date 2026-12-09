@@ -1,0 +1,36 @@
+\begin{table*}[t!]
+\centering
+\caption{Built-environment and population factors associated with the discrepancy between sampling rate and spatial representativeness across census tracts.}
+\label{tab:factors}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Factor & \phantom{$-$}Gravy, FL & \phantom{$-$}Undisclosed, FL & \phantom{$-$}Unacast, CA \\
+\midrule
+\multicolumn{4}{@{}l}{Built environment} \\
+\quad Population density & $-$0.009 {[}$-$0.025, 0.006{]} & \phantom{$-$}\textbf{0.030} {[}0.019, 0.042{]} & $-$0.002 {[}$-$0.015, 0.011{]} \\
+\quad Building density & $-$0.005 {[}$-$0.016, 0.007{]} & $-$\textbf{0.021} {[}$-$0.028, $-$0.015{]} & $-$0.008 {[}$-$0.015, $-$0.000{]} \\
+\quad Multifamily housing & \phantom{$-$}\textbf{0.014} {[}0.006, 0.023{]} & $-$\textbf{0.015} {[}$-$0.022, $-$0.007{]} & \phantom{$-$}\textbf{0.016} {[}0.009, 0.022{]} \\
+\quad Residential land share & \phantom{$-$}\textbf{0.049} {[}0.040, 0.059{]} & \phantom{$-$}\textbf{0.058} {[}0.050, 0.067{]} & \phantom{$-$}\textbf{0.048} {[}0.043, 0.053{]} \\
+\quad Distance to coast & $-$0.013 {[}$-$0.024, $-$0.002{]} & \phantom{$-$}\textbf{0.015} {[}0.006, 0.023{]} & $-$\textbf{0.014} {[}$-$0.023, $-$0.006{]} \\
+\multicolumn{4}{@{}l}{Population} \\
+\quad Non-White share & \phantom{$-$}0.009 {[}$-$0.002, 0.020{]} & \phantom{$-$}0.006 {[}$-$0.003, 0.015{]} & $-$0.001 {[}$-$0.006, 0.004{]} \\
+\quad Aged 65 or older & $-$0.009 {[}$-$0.017, 0.000{]} & $-$0.006 {[}$-$0.013, 0.001{]} & $-$\textbf{0.009} {[}$-$0.014, $-$0.003{]} \\
+\quad Bachelor's degree & $-$0.000 {[}$-$0.009, 0.008{]} & \phantom{$-$}\textbf{0.014} {[}0.006, 0.023{]} & \phantom{$-$}\textbf{0.019} {[}0.012, 0.027{]} \\
+\quad Poverty & \phantom{$-$}0.004 {[}$-$0.004, 0.011{]} & \phantom{$-$}0.005 {[}$-$0.002, 0.011{]} & $-$0.005 {[}$-$0.011, 0.002{]} \\
+\quad No home internet & \phantom{$-$}0.001 {[}$-$0.005, 0.006{]} & $-$0.003 {[}$-$0.007, 0.002{]} & \phantom{$-$}\textbf{0.008} {[}0.003, 0.013{]} \\
+\midrule
+\multicolumn{4}{@{}l}{Residual deviance accounted for (\%)} \\
+\quad Built environment & \phantom{$-$}11.7 & \phantom{$-$}29.7 & \phantom{$-$}12.9 \\
+\quad Population & \phantom{$-$}\phantom{0}4.5 & \phantom{$-$}\phantom{0}5.5 & \phantom{$-$}\phantom{0}3.1 \\
+\quad All ten factors & \phantom{$-$}16.2 & \phantom{$-$}35.1 & \phantom{$-$}16.1 \\
+\midrule
+Mean discrepancy & \phantom{$-$}0.261 & \phantom{$-$}0.274 & \phantom{$-$}0.275 \\
+Census tracts (counties) & \phantom{$-$}4,978 (66) & \phantom{$-$}5,042 (67) & \phantom{$-$}8,919 (58) \\
+\bottomrule
+\end{tabular*}
+
+\vspace{3pt}
+\begin{minipage}{\textwidth}
+\addtabletext{\leftskip=0pt \sffamily Each estimate is the average change in the discrepancy per one-standard-deviation increase in a factor. It comes from a resident-weighted fractional-logit model fitted to the census tracts of one dataset. The discrepancy (0 to 1) is the excess of a census tract's sampling-rate rank over its spatial-representativeness rank as a share of the maximum possible excess. Standard deviations and the mean discrepancy are resident-weighted within the dataset. The controls in every model are a cubic B-spline of the sampling-rate rank and the log record count. Every model also includes the county means of the ten factors. Brackets give 95\% intervals from standard errors clustered by county. Bold estimates have $q<0.05$, where $q$ is the Benjamini--Hochberg adjusted $P$ value within the model. An estimate whose interval excludes zero is therefore not always bold. The rows on residual deviance give the share of the residual deviance of the controls-only model that the factors account for together with their county means. Group shares come from a Shapley decomposition and add up to the total before rounding. Estimates and $q$ values at both scales are in SI Appendix, Table S6, and the shares for block groups are in Table S9. Values are rounded from the unrounded estimates and can differ in the last digit from the rounded values in SI Appendix, Table S6. FL, Florida. CA, California.\par}
+\end{minipage}
+\end{table*}

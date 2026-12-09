@@ -1,0 +1,8 @@
+dataset,state,record_definition,period,records,residents,sampling_rate,counties,census_tracts,block_groups
+Gravy,FL,Device at its inferred home location,"Sep 1 to Oct 15, 2022",1435404,22416077,6.403457661213423,67,5067,13284
+Undisclosed,FL,Device at its inferred home location,"Sep 1 to Oct 15, 2022",3566295,22416077,15.90954117439907,67,5067,13284
+Advan,FL,Device counted in its home block group,September 2022,2160082.0000014184,22416077,9.636307013048798,67,5067,13284
+Replica,FL,Synthetic household,,8349289,22416077,37.24687865767056,67,5067,13284
+Unacast,CA,Device at its inferred home location,"Dec 1, 2024 to Feb 28, 2025",2386294,39287377,6.073945837615986,58,9036,25477
+Advan,CA,Device counted in its home block group,December 2024,1046064.809608607,39287377,2.6625977336400113,58,9036,25477
+Replica,CA,Synthetic household,,15079794,39287377,38.38330566074696,58,9036,25477

@@ -1,0 +1,10 @@
+# Versions with which the results of the paper were computed (Python 3.10.14).
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.3
+statsmodels==0.13.5
+patsy==1.0.1
+matplotlib==3.10.5
+# Moran's I and the eigenvector filtering in models/
+libpysal==4.13.0
+esda==2.7.0
